@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+
+@layer base {
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-4 py-2 rounded-md font-medium hover:opacity-90 transition-opacity duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface border border-gray-300 text-text-primary px-4 py-2 rounded-md font-medium hover:bg-gray-50 transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-surface rounded-lg shadow-card p-lg;
+  }
+  
+  .input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+  }
+}
+
+/* Leaflet marker icon fix */
+.leaflet-marker-icon {
+  margin-left: -12px !important;
+  margin-top: -12px !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 10px;
+}
